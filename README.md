@@ -1,4 +1,3 @@
-សូម update អោយកាន់តែល្អជាងនេះ
 
 <div align="center">
 
