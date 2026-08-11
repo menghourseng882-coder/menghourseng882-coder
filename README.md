@@ -65,64 +65,164 @@ Goal:
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/html-icon.svg" width="70" height="70" />
-<br><strong>HTML</strong>
-</td>
+<div class="tech-marquee">
+  <div class="tech-track">
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/css-icon.svg" width="70" height="70" />
-<br><strong>CSS</strong>
-</td>
+    <!-- Set 1 -->
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/html-icon.svg" />
+      <strong>HTML</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="70" height="70" />
-<br><strong>JavaScript</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/css-icon.svg" />
+      <strong>CSS</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="70" height="70" />
-<br><strong>React</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/js-icon.svg" />
+      <strong>JavaScript</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="70" height="70" />
-<br><strong>Python</strong>
-</td>
-</tr>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/react-icon.svg" />
+      <strong>React</strong>
+    </div>
 
-<tr>
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="70" height="70" />
-<br><strong>MySQL</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/python-icon.svg" />
+      <strong>Python</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="70" height="70" />
-<br><strong>GitHub</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" />
+      <strong>MySQL</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="70" height="70" />
-<br><strong>Docker</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/github-icon.svg" />
+      <strong>GitHub</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=nextjs" width="70" height="70" />
-<br><strong>Next.js</strong>
-</td>
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/docker-icon.svg" />
+      <strong>Docker</strong>
+    </div>
 
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=nodejs" width="70" height="70" />
-<br><strong>Node.js</strong>
-</td>
-</tr>
-</table>
+    <div class="tech-item">
+      <img src="https://skillicons.dev/icons?i=nextjs" />
+      <strong>Next.js</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://skillicons.dev/icons?i=nodejs" />
+      <strong>Node.js</strong>
+    </div>
+
+    <!-- Set 2 - Duplicate for seamless loop -->
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/html-icon.svg" />
+      <strong>HTML</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/css-icon.svg" />
+      <strong>CSS</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/js-icon.svg" />
+      <strong>JavaScript</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/react-icon.svg" />
+      <strong>React</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/python-icon.svg" />
+      <strong>Python</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" />
+      <strong>MySQL</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/github-icon.svg" />
+      <strong>GitHub</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://techstack-generator.vercel.app/docker-icon.svg" />
+      <strong>Docker</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://skillicons.dev/icons?i=nextjs" />
+      <strong>Next.js</strong>
+    </div>
+
+    <div class="tech-item">
+      <img src="https://skillicons.dev/icons?i=nodejs" />
+      <strong>Node.js</strong>
+    </div>
+
+  </div>
+</div>
 
 </div>
 
+<style>
+.tech-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.tech-track {
+  display: flex;
+  width: max-content;
+  gap: 45px;
+  animation: tech-scroll 25s linear infinite;
+}
+
+.tech-item {
+  width: 120px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.tech-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.tech-item strong {
+  display: block;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@keyframes tech-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.tech-marquee:hover .tech-track {
+  animation-play-state: paused;
+}
+</style>
 ---
 
 # Frontend Development
